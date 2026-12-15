@@ -36,7 +36,7 @@ import {ostSongs,ostOverrides,ostPending} from './ost.js';
 import {media} from './media.js';
 import {catalogSongs} from './catalog.js';
 import {sceneSongs,sceneTags} from './scenes.js';
-import {personalSongs,personalOverrides} from './personal.js?v=beast-zea';
+import {personalSongs,personalOverrides} from './personal.js?v=neon';
 // Mood and energy tags are editorial interpretations, not measured audio features.
 const rows = [
  ['love-options','Love Options','BESTie',2013,'playful crush sunshine',78,'A sparkling little list of romantic possibilities.',true,2026,'NPqtL1dtrlA'],
@@ -154,7 +154,6 @@ export const catalogWithoutAudio=()=>calibrateCatalog(assembledSongs,curationOpt
 export const songs=calibrateCatalog(assembledSongs,{...curationOptions,audioProfiles:[...audioListeningProfiles,...soloAudioListeningProfiles,...threeSoloAudioListeningProfiles]});
 export const unfinished=[
  ...ostPending,
- {id:'neon-memory',title:'Neon',artist:'Artist to add',lovedYear:2026,note:'A favorite this year. The artist and version are still to be added.'},
  {id:'one-spot-memory',title:'One Spot',artist:'TWICE · title to confirm',lovedYear:null,note:'Saved as remembered. Possibly ONE SPARK; the exact track is still to be confirmed.'},
  {id:'hug-memory',title:'Hug',artist:'Artist / version to confirm',lovedYear:null,note:'Saved with the original H.O.T. reference. The best-known track with this title is by TVXQ!; keeping the memory open until confirmed.'},
  {id:'a-nation-memory',title:'a-nation memory',artist:'JYJ · performance to add',lovedYear:null,note:'A live-performance memory. The song, year, and recording will be added later.'}

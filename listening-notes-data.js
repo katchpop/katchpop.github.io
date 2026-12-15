@@ -184,6 +184,15 @@ add('disc-aoa-1492981654',
  ['Brave Brothers, Chakun and JS are credited for composition. The Korean title 사뿐사뿐 evokes light, quiet steps.','作曲署名包括 Brave Brothers、Chakun、JS。韩文歌名 사뿐사뿐 带着轻轻、悄悄迈步的意思。','용감한 형제, 차쿤, JS가 작곡에 참여했어요. 제목 사뿐사뿐은 가볍고 조용한 발걸음을 떠올리게 해요.'],
  ['The Bias List points to this contrast in arrangement as a strength.','The Bias List 将这种编曲反差视为亮点。','The Bias List는 이런 편곡의 대비를 강점으로 봐요.'],
  [source('AllMusic · Like a Cat credits','https://www.allmusic.com/album/like-a-cat-mw0002830320'),source('The Bias List · Like a Cat review · Nick','https://thebiaslist.com/2019/08/02/random-shuffle-review-aoa-like-a-cat/')]);
+add('neon-memory',
+ ['How many different ways can a group sing one short hook?','同一句短短的旋律，九个人能唱出多少种层次？','짧은 훅 하나를 아홉 명이 얼마나 다채롭게 부를 수 있을까요?'],
+ [['Tap along to the bass. Listen for the syllables that end abruptly while the low notes keep ringing.','跟着低音打拍子。留意人声突然收住的地方，低音还在响。','베이스에 맞춰 박자를 세어 보세요. 목소리가 짧게 끊겨도 저음은 계속 울려요.'],
+  ['In the a cappella passage, pick out a lower voice and follow it under the top line.','到了无伴奏合唱的段落，试着从主旋律下面挑出一个低声部，一路跟着它听。','아카펠라 구간에서는 주선율 아래 깔린 낮은 목소리 하나를 골라 따라가 보세요.']],
+ ['The clipped lines work like extra drum hits. When the voices stretch into harmony, the same singers suddenly seem to fill a much larger room.','短促的咬字像给鼓点加了一层重音。等到和声拉长，同样几个人的声音，忽然就把空间撑开了。','짧게 끊는 발음이 드럼처럼 박자를 짚어요. 화음이 길게 이어지면 같은 목소리들이 갑자기 더 넓은 공간을 채우는 듯해요.'],
+ ['Yoo Young-jin and Dem Jointz worked together on A2O LITE’s debut single.','俞永镇和 Dem Jointz 合作打造了 A2O LITE 的出道单曲。','유영진과 뎀 조인츠가 에이투오 라이트의 데뷔 싱글을 함께 만들었어요.'],
+ ['Nick at The Bias List hears echoes of second-generation K-pop in the way the Korean syllables play against an uneven beat. He singles out the stacked vocals as a Yoo Young-jin signature.','The Bias List 的 Nick 从韩语咬字和错落的节拍里听出了二代 K-pop 的味道。他尤其喜欢层层叠起的人声，认为这是俞永镇的招牌。','The Bias List의 닉은 들쭉날쭉한 리듬과 한국어의 말맛이 어우러지는 데서 2세대 케이팝을 떠올려요. 겹겹이 쌓은 보컬에서는 유영진 특유의 색깔을 짚었어요.'],
+ [source('A2O LITE · NEON · Official video','https://www.youtube.com/watch?v=D968qfUZMUE'),source('Nick · The Bias List · NEON','https://thebiaslist.com/2026/10/12/song-review-a2o-lite-neon/'),source('Melon · A2O LITE · Artist profile','https://www.melon.com/artist/detail.htm?artistId=5217450')]);
+notes['neon-memory'].creditSources=[1];
 add('giiirip',
  ['The hook asks you to stand up. Why do the drums step back?','副歌喊你起立，鼓点怎么反而退后了？','후렴은 일어서라는데, 왜 드럼은 한발 물러설까요?'],
  [['Follow the bright electronic line above the bass. Try tapping along to just the low notes on a second listen.','先听低音上方那条明亮的电子旋律。再听一遍，这次只跟着低音打拍子。','묵직한 베이스 위로 튀어 오르는 전자음을 따라가 보세요. 두 번째는 저음에만 박자를 맞춰 보세요.'],

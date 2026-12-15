@@ -1,6 +1,6 @@
-import {listeningNotesCopy} from './listening-notes.js';
-import {messageRows,descriptionTranslations} from './translations.js?v=compact-player';
-import {songs} from './data.js?v=samuel-seulgi-soyeon';
+import {listeningNotesCopy} from './listening-notes.js?v=neon';
+import {messageRows,descriptionTranslations} from './translations.js?v=neon';
+import {songs} from './data.js?v=neon';
 import {SHAPE_PRESETS} from './engine.js?v=remaining-22';
 
 const supportedLanguages=['en','zh','ko'];

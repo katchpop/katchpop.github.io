@@ -1,4 +1,4 @@
-import {listeningNotes,listeningNoteContentCopy} from './listening-notes-data.js';
+import {listeningNotes,listeningNoteContentCopy} from './listening-notes-data.js?v=neon';
 
 export const listeningNotesCopy=[
  ['Listening notes','听歌笔记','리스닝 노트'],

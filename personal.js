@@ -1,4 +1,4 @@
-// Personal favorites explicitly supplied by Clara, verified on 2026-12-11.
+// Personal favorites explicitly supplied by Clara, verified through 2026-12-15.
 // Preserve original recordings and first-release chronology; no personal dates are inferred.
 export const personalFavoriteIds=[
   "fiction",
@@ -126,6 +126,7 @@ export const personalFavoriteIds=[
   "sechskies-heartbreak",
   "hot-warriors-descendant",
   "hot-we-are-the-future",
+  "neon-memory",
   "a2o-soul-superstar",
   "candy",
   "shaun-way-back-home",
@@ -1992,6 +1993,45 @@ export const personalSongs=[
     ]
   },
   {
+    "id": "neon-memory",
+    "title": "NEON",
+    "artist": "A2O & A2O LITE",
+    "artistFamily": "A2O LITE",
+    "year": 2026,
+    "releaseDate": "2026-10-13",
+    "language": "ko",
+    "tags": [
+      "dancefloor",
+      "defiant"
+    ],
+    "energy": 86,
+    "description": "A heavy bass line, a clipped hook, then voices weaving together.",
+    "favorite": true,
+    "lovedYear": 2026,
+    "album": "NEON - Single",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/600x600bb.jpg",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/43/b8/4043b833-ec96-7807-fd8c-f74a62e777f3/mzaf_2462934578689260207.plus.aac.p.m4a",
+    "store": "https://music.apple.com/us/album/neon/6820428726?i=6820428730&uo=4",
+    "video": "D968qfUZMUE",
+    "catalogId": 6820428730,
+    "recordingArtist": "A2O & A2O LITE",
+    "recordingTitle": "NEON",
+    "recordingDate": "2026-10-13T12:00:00Z",
+    "metadataSource": "https://itunes.apple.com/lookup?id=6820428726&entity=song&country=us",
+    "releaseSource": "https://music.apple.com/us/album/neon-single/6820428726",
+    "catalogChecked": "2026-12-15",
+    "searchAliases": [
+      "A2O LIGHT",
+      "A20 LITE",
+      "A20 LIGHT",
+      "에이투오 라이트",
+      "A2O 라이트",
+      "네온",
+      "霓虹",
+      "霓虹灯"
+    ]
+  },
+  {
     "id": "a2o-soul-superstar",
     "title": "SUPERSTAR",
     "artist": "A2O & A2O SOUL",
@@ -2828,6 +2868,11 @@ export const personalCopy=[
     "A big, fearless chorus for a future you want to make your own.",
     "唱得响亮一点，把未来握在自己手里。",
     "내 손으로 만들어 갈 미래를 향한 대담한 후렴."
+  ],
+  [
+    "A heavy bass line, a clipped hook, then voices weaving together.",
+    "厚重的低音托着短促的旋律，几道声线渐渐交织在一起。",
+    "묵직한 베이스와 짧게 끊기는 훅 위로 여러 목소리가 겹쳐져요."
   ],
   [
     "Bright synths, a wide-open chorus, and a little starry-eyed confidence.",
