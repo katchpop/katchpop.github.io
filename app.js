@@ -7,7 +7,7 @@ import {createDiscoverySession,createPaletteCycle} from './discovery.js?v=remain
 import {createShapeMotion} from './motion.js?v=latest-picks';
 import {createPreviewPlayer} from './player.js?v=compact-player';
 import {setupPlayerControls} from './player-controls.js';
-import {setupLanguage} from './i18n.js?v=neon';
+import {setupLanguage} from './i18n.js?v=language-switch';
 import {setupScrollHeader} from './header.js';
 import {mergeCollectionBackup} from './collection-backup.js';
 import {migratedURL} from './site-config.js';

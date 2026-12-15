@@ -68,20 +68,64 @@ export function setupLanguage() {
  const originalTitle=document.title,description=document.querySelector('meta[name="description"]'),originalDescription=description?.content;
  let observer,lastAnnounced;
  function translatedValue(node,key,current){let records=key===null?sourceNodes:sourceAttributes;let record=records.get(node);if(key!==null){if(!record){record=new Map();records.set(node,record);}let entry=record.get(key);if(!entry||current!==entry.last)entry={source:current,last:current};entry.last=translate(entry.source,language);record.set(key,entry);return entry.last;}if(!record||current!==record.last)record={source:current,last:current};record.last=translate(record.source,language);records.set(node,record);return record.last;}
- function localize() {
-  observer?.disconnect();
-  document.documentElement.lang=language==='zh'?'zh-Hans':language;
-  document.title=translate(originalTitle,language);if(description)description.content=translate(originalDescription,language);
-  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode(node){return node.parentElement?.closest('script,style,textarea,[data-no-translate]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
-  let node;while((node=walker.nextNode())){const next=translatedValue(node,null,node.nodeValue);if(next!==node.nodeValue)node.nodeValue=next;}
-  document.querySelectorAll('[aria-label],[placeholder],[title],[alt]').forEach(el=>{if(el.closest('[data-no-translate]'))return;for(const attr of ['aria-label','placeholder','title','alt']){if(!el.hasAttribute(attr))continue;const current=el.getAttribute(attr),next=translatedValue(el,attr,current);if(next!==current)el.setAttribute(attr,next);}});
-  select.setAttribute('aria-label',language==='zh'?'界面语言':language==='ko'?'화면 언어':'Interface language');
-  const auto=select.querySelector('[value="auto"]');auto.textContent=(language==='zh'?'自动':language==='ko'?'자동':'Auto')+' · '+nativeLanguageNames[resolveLanguage('auto',browserLanguages())];
-  select.value=preference;
-  if(lastAnnounced!==language){lastAnnounced=language;window.dispatchEvent(new CustomEvent('katch:languagechange',{detail:{language}}));}
-  observer?.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','placeholder','title','alt']});
+ const skip='script,style,textarea,[data-no-translate]';
+ const attributes=['aria-label','placeholder','title','alt'];
+ const attributeSelector=attributes.map(name=>'['+name+']').join(',');
+ function updateText(node) {
+  if(!node.nodeValue.trim()||node.parentElement?.closest(skip))return;
+  const next=translatedValue(node,null,node.nodeValue);
+  if(next!==node.nodeValue)node.nodeValue=next;
  }
- observer=new MutationObserver(localize);
+ function updateAttributes(el,names=attributes) {
+  if(el.closest(skip))return;
+  for(const name of names) {
+   const current=el.getAttribute(name);
+   if(current===null)continue;
+   const next=translatedValue(el,name,current);
+   if(next!==current)el.setAttribute(name,next);
+  }
+ }
+ function translateTree(root) {
+  if(root.nodeType===Node.TEXT_NODE)return updateText(root);
+  if(root.nodeType!==Node.ELEMENT_NODE||root.closest(skip))return;
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+  let node;
+  while((node=walker.nextNode()))updateText(node);
+  updateAttributes(root);
+  root.querySelectorAll(attributeSelector).forEach(el=>updateAttributes(el));
+ }
+ function observe() {
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:attributes});
+ }
+ // The native picker may have a tentative selection. Only language changes
+ // should touch it. Audio ticks and new results only need local translation.
+ function localizeChanges(records) {
+  observer.disconnect();
+  try {
+   for(const record of records) {
+    if(!record.target.isConnected)continue;
+    if(record.type==='attributes')updateAttributes(record.target,[record.attributeName]);
+    else if(record.type==='characterData')updateText(record.target);
+    else for(const node of record.addedNodes)if(node.isConnected)translateTree(node);
+   }
+  } finally {observe();}
+ }
+ function localize() {
+  observer.disconnect();
+  try {
+   document.documentElement.lang=language==='zh'?'zh-Hans':language;
+   document.title=translate(originalTitle,language);
+   if(description)description.content=translate(originalDescription,language);
+   translateTree(document.body);
+   select.setAttribute('aria-label',language==='zh'?'界面语言':language==='ko'?'화면 언어':'Interface language');
+   const auto=select.querySelector('[value="auto"]');
+   const label=(language==='zh'?'自动':language==='ko'?'자동':'Auto')+' · '+nativeLanguageNames[resolveLanguage('auto',browserLanguages())];
+   if(auto.textContent!==label)auto.textContent=label;
+   if(select.value!==preference)select.value=preference;
+  } finally {observe();}
+  if(lastAnnounced!==language){lastAnnounced=language;window.dispatchEvent(new CustomEvent('katch:languagechange',{detail:{language}}));}
+ }
+ observer=new MutationObserver(localizeChanges);
  select.addEventListener('change',()=>{preference=select.value;language=resolveLanguage(preference,browserLanguages());try{localStorage.setItem(storageKey,preference);}catch{/* Switching still works for this visit. */}localize();});
  window.addEventListener('languagechange',()=>{if(preference==='auto'){language=resolveLanguage(preference,browserLanguages());localize();}});
  window.addEventListener('storage',e=>{if(e.key===storageKey){preference=readPreference();language=resolveLanguage(preference,browserLanguages());localize();}});
