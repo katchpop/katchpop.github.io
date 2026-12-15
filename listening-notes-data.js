@@ -184,7 +184,37 @@ add('disc-aoa-1492981654',
  ['Brave Brothers, Chakun and JS are credited for composition. The Korean title 사뿐사뿐 evokes light, quiet steps.','作曲署名包括 Brave Brothers、Chakun、JS。韩文歌名 사뿐사뿐 带着轻轻、悄悄迈步的意思。','용감한 형제, 차쿤, JS가 작곡에 참여했어요. 제목 사뿐사뿐은 가볍고 조용한 발걸음을 떠올리게 해요.'],
  ['The Bias List points to this contrast in arrangement as a strength.','The Bias List 将这种编曲反差视为亮点。','The Bias List는 이런 편곡의 대비를 강점으로 봐요.'],
  [source('AllMusic · Like a Cat credits','https://www.allmusic.com/album/like-a-cat-mw0002830320'),source('The Bias List · Like a Cat review · Nick','https://thebiaslist.com/2019/08/02/random-shuffle-review-aoa-like-a-cat/')]);
+add('giiirip',
+ ['The hook asks you to stand up. Why do the drums step back?','副歌喊你起立，鼓点怎么反而退后了？','후렴은 일어서라는데, 왜 드럼은 한발 물러설까요?'],
+ [['Follow the bright electronic line above the bass. Try tapping along to just the low notes on a second listen.','先听低音上方那条明亮的电子旋律。再听一遍，这次只跟着低音打拍子。','묵직한 베이스 위로 튀어 오르는 전자음을 따라가 보세요. 두 번째는 저음에만 박자를 맞춰 보세요.'],
+  ['Keep tapping into the hook. Notice how much of the beat you now supply yourself.','进副歌也别停。你会发现有几拍，像是自己替鼓手补上的。','후렴에서도 계속 박자를 짚어 보세요. 어느 순간 직접 채워 넣는 박자가 들릴 거예요.']],
+ ['A chant usually puts the loudest voice out front. Here, the space around G-DRAGON leaves an opening for a crowd to sing back.','齐喊式的副歌通常让领唱冲在最前面。这里 G-DRAGON 的声音往后靠，倒给了台下接唱的空间。','구호를 외칠 때는 선창하는 목소리가 맨 앞에 서기 마련이죠. 여기서는 지드래곤이 한발 물러서서 관객이 따라 부를 자리가 생겨요.'],
+ ['G-DRAGON and TEDDY co-wrote the music. TAEYANG contributed lyrics. Listen for a reworking of the melody from Kelis’s “Milkshake.”','G-DRAGON 和 TEDDY 参与作曲，太阳参与作词。留意其中重新演绎的 Kelis《Milkshake》旋律。','지드래곤과 테디가 작곡에, 태양이 작사에 참여했어요. 켈리스의 ‘Milkshake’ 선율을 새롭게 연주한 대목도 들어 보세요.'],
+ ['Try the chorus twice. Once on headphones, then imagining a stadium answering back. Does the space feel different?','先戴耳机听一遍，再想象全场观众一起接唱。你对这段留白的感觉会变吗？','먼저 헤드폰으로 듣고, 다음엔 공연장 전체가 떼창하는 모습을 상상해 보세요. 그 빈자리가 다르게 들리나요?'],
+ [source('YG Entertainment · GiiiRIP','https://www.ygfamily.com/en/news/report/7605'),
+  source('Nick · The Bias List','https://thebiaslist.com/2026/11/25/song-review-bigbang-giiirip/'),
+  source('Debashree Dutta · Rolling Stone India','https://rollingstoneindia.com/bigbang-giiirip-song-analysis/amp/')]);
+notes.giiirip.readings=[
+ {ref:1,text:['Nick finds the hook catchy, but hears it lose force as the drums thin out and G-DRAGON slips back in the mix.','Nick 觉得旋律很抓耳，但鼓点一稀，G-DRAGON 的声音又埋在伴奏里，副歌的冲击力就打了折扣。','닉은 귀에 감기는 훅이지만 타악기가 줄고 지드래곤의 목소리가 뒤로 묻히면서 힘이 빠진다고 평해요.']},
+ {ref:2,text:['Dutta hears two decades of public attention in the song, from the fans who stayed to the critics who kept watching.','Dutta 从歌里听到了二十年来一路跟随 BIGBANG 的目光，有始终相伴的歌迷，也有持续审视他们的批评者。','두타는 오랜 팬들의 응원과 끊이지 않은 비판 속에서 빅뱅이 보낸 20년을 이 곡에서 읽어내요.']}
+];
+add('hit-exo-854908536',
+ ['The bells say Christmas. The voices remember someone who left.','铃声在过圣诞，歌声却在想念一个离开的人。','방울 소리는 크리스마스를 알리는데 목소리에는 떠난 사람이 남아 있어요.'],
+ [['Listen for the grain of the guitar under the bells. It gives the rhythm a soft edge.','铃声下方有一层带着颗粒感的吉他声，把每一拍的边缘磨得很柔和。','방울 소리 밑에서 기타 줄이 울리는 결을 들어 보세요. 박자의 모서리가 부드럽게 들려요.'],
+  ['Pick one voice and follow it until it disappears into the harmonies.','选一个人的声音一路跟着听，看看从哪一刻开始，它融进了和声。','한 사람의 목소리가 화음 안으로 스며드는 순간까지 따라가 보세요.']],
+ ['The tune is easy to sing together. That makes the private memory of a first love feel like a tradition you can share every winter.','这段旋律很容易让人跟着合唱。一个人对初恋的回忆，就这样变成了每年冬天大家一起重温的事。','함께 부르기 좋은 멜로디 덕에 한 사람의 첫사랑 이야기가 겨울마다 다 같이 꺼내 보는 추억이 돼요.'],
+ ['Kenzie wrote the Korean lyrics, composed the song with Kim Jung-bae and arranged it for EXO’s 2013 winter album Miracles in December.','这首歌收录于 EXO 2013 年冬季专辑《十二月的奇迹》。Kenzie 写韩文词并编曲，与金正培共同作曲。','엑소의 2013년 겨울 앨범 《12월의 기적》 수록곡이에요. 켄지가 한국어 가사와 편곡을 맡고 김정배와 함께 작곡했어요.'],
+ ['Nick at The Bias List draws attention to the faint, knocking percussion tucked behind EXO’s harmonies.','The Bias List 的 Nick 特别提到和声背后若隐若现的敲击声，听起来像有人在轻轻叩门。','The Bias List의 닉은 엑소의 화음 뒤로 작게 들리는 노크 같은 타악기 소리에 주목해요.'],
+ [source('Bugs · Miracles in December · credits','https://music.bugs.co.kr/album/400586'),source('Nick · The Bias List · The First Snow','https://thebiaslist.com/2019/10/19/k-pop-a-z-review-exo-the-first-snow/')]);
+add('hit-winner-1266573398',
+ ['The beat rocks from side to side. The voice catches on its edges.','节拍左右摇摆，歌声里却带着一点粗粝。','리듬은 좌우로 흔들리고 그 위로 살짝 거친 목소리가 걸려요.'],
+ [['Tap an even pulse, then listen for the drum accents that land between taps.','先均匀地打拍子，再听听有几下重音刚好落在两拍之间。','일정하게 박자를 짚다가 그 사이에 놓이는 드럼의 강세를 들어 보세요.'],
+  ['Compare the clipped rap phrases with the way Seungyoon stretches out a vowel in the hook.','把说唱里短促的断句和姜昇润在副歌里拉长的元音放在一起听。','랩의 짧게 끊는 호흡과 후렴에서 강승윤이 모음을 길게 끄는 소리를 비교해 보세요.']],
+ ['The spaces between syllables keep changing against a steady dancehall rhythm. That push and pull is what gives the track its sway.','舞厅雷鬼的律动一直很稳，字与字之间的空隙却忽长忽短。这首歌的摇摆感就来自这一松一紧。','댄스홀 리듬은 일정한데 음절 사이의 간격은 계속 바뀌어요. 그 밀고 당김이 곡을 출렁이게 해요.'],
+ ['WINNER members contributed to both the writing and composition of “ISLAND” and its companion single “LOVE ME LOVE ME.”','WINNER 成员参与了《ISLAND》和另一首主打曲《LOVE ME LOVE ME》的作词与作曲。','위너 멤버들이 더블 타이틀곡 ‘ISLAND’와 ‘LOVE ME LOVE ME’ 두 곡의 작사와 작곡에 참여했어요.'],
+ ['Nick at The Bias List finds the tropical production familiar, but singles out Seungyoon’s vocal texture as the reason the hook works.','The Bias List 的 Nick 觉得热带舞曲的编排有些熟悉，真正让副歌出彩的是姜昇润的音色。','The Bias List의 닉은 익숙한 트로피컬 사운드 속에서도 훅을 살려 내는 강승윤의 음색을 짚었어요.'],
+ [source('Soompi · OUR TWENTY FOR · track list','https://www.soompi.com/article/1015723wpp/winner-shares-teaser-image-details-upcoming-summer-comeback'),source('Nick · The Bias List · ISLAND','https://thebiaslist.com/2017/08/05/song-review-winner-island/')]);
 notes['lovesick-girls'].creditSources=[0,2];
 notes['itzy-wannabe'].creditSources=[0,2];
 export const listeningNotes=Object.freeze(notes);
-export const listeningNoteContentCopy=Object.values(notes).flatMap(n=>[n.lead,...n.cues,n.distinct,n.credits,n.context]);
+export const listeningNoteContentCopy=Object.values(notes).flatMap(n=>[n.lead,...n.cues,n.distinct,n.credits,n.context,...(n.readings||[]).map(r=>r.text)]);

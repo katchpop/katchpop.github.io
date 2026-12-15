@@ -28,8 +28,8 @@
  <link rel="shortcut icon" type="image/x-icon" href="https://katchpop.github.io/favicon.ico">
  <link rel="apple-touch-icon" sizes="180x180" href="https://katchpop.github.io/apple-touch-icon.png">
  <script src="theme.js?v=one-click-theme"></script>
- <link rel="stylesheet" href="style.css?v=katchpop"><link rel="stylesheet" href="theme.css?v=one-click-theme"><script type="module" src="app.js?v=katchpop"></script>
-<link rel="stylesheet" href="./listening-notes.css?v=1">
+ <link rel="stylesheet" href="style.css?v=katchpop"><link rel="stylesheet" href="theme.css?v=one-click-theme"><script type="module" src="app.js?v=note-links"></script>
+<link rel="stylesheet" href="./listening-notes.css?v=2">
 <link rel="stylesheet" href="sharing.css?v=compact-player">
  <link rel="stylesheet" href="player.css?v=compact-player">
 </head>
@@ -108,7 +108,7 @@
   <form id="archive-form" class="library-controls archive-controls" role="search" aria-label="Search Clara’s all-time favorites"><div class="library-search"><label for="archive-search">Search Clara’s Picks</label><input id="archive-search" type="search" placeholder="Song title, artist, drama, or album…" autocomplete="off" maxlength="120" aria-controls="timeline"></div><div><label for="archive-artist">Artist</label><div class="select-wrap"><select id="archive-artist" aria-controls="timeline"></select></div></div><div><label for="archive-order">Release order</label><div class="select-wrap"><select id="archive-order" aria-controls="timeline"><option value="newest">Newest to oldest</option><option value="oldest">Oldest to newest</option></select></div></div></form>
   <div class="library-results-heading archive-results-heading"><p id="archive-count" role="status" aria-live="polite" aria-atomic="true"></p><button id="archive-reset" class="text-button">Clear filters</button></div>
   <p class="archive-help small">Sorted by original release date. Choose newest to oldest or oldest to newest; revival years stay beside the song.</p>
-  <div class="notes-intro"><label class="notes-filter"><input type="checkbox" id="archive-notes"><span>With listening notes</span></label><p>First edition: 18 listening notes across NewJeans, BIGBANG, BLACKPINK, ITZY and AOA. More songs await their notes.</p></div><div id="timeline"></div>
+  <div class="notes-intro"><label class="notes-filter"><input type="checkbox" id="archive-notes"><span>With listening notes</span><span id="notes-count" data-no-translate></span></label><p>Choose a song to read about its sound, credits and reviews.</p></div><div id="timeline"></div>
   <section class="letter"><span class="letter-mark" aria-hidden="true" data-ui-icon="mail"></span><div><p class="eyebrow">A SONG FOR A SONG</p><h2>You had it on repeat, too?</h2><p>Tell me the song, the year, the memory.<br>I’d love to hear what stayed with you.</p><a href="mailto:kkclara.jiao@gmail.com?subject=A%20song%20for%20a%20song" class="mail-link">kkclara.jiao@gmail.com</a></div><span class="letter-doodle" aria-hidden="true" data-ui-icon="heart"></span></section>
  </section>
  </main>
