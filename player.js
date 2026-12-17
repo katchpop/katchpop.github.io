@@ -1,4 +1,4 @@
-import {previewSources} from './preview-sources.js?v=library-extended';
+import {previewSources} from './preview-sources.js?v=edition-review-2';
 
 // Some mobile browsers ignore writes to media.volume. Only route their audio
 // through Web Audio once the listener actually moves the volume slider.
