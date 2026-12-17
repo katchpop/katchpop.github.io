@@ -115,11 +115,7 @@ function renderPlayer({song,status}){
   $('#player-art').innerHTML=art(song);
   const store=$('#player-store');
   store.innerHTML=storeLink(song);store.hidden=!song.store;
-  if(song.store){
-   const link=store.querySelector('a');
-   link.innerHTML='<span class="store-long">Preview by iTunes</span><span class="store-short">iTunes</span>';
-   link.title='Previews provided courtesy of iTunes.';
-  }
+  if(song.store)store.querySelector('a').title='Previews provided courtesy of iTunes.';
   const links=listenLinks(song),full=$('#player-full'),spotify=$('#player-spotify');
   full.textContent=links.original?'Listen to the original':'YouTube';
   full.title=links.original?'Listen to the original':song.video?'Watch on YouTube':'Find full song on YouTube';

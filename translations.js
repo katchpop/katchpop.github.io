@@ -188,7 +188,6 @@ export const messageRows = [
 ["Settings", "播放设置", "재생 설정"],
 ["Share", "分享", "공유"],
 ["Recently played", "最近听过", "최근 들은 곡"],
-["Preview by iTunes", "iTunes 试听", "iTunes 미리 듣기"],
 ["Use your device’s volume buttons.", "请用设备音量键调节。", "기기의 음량 버튼을 사용해 주세요."],
 ["Volume", "音量", "음량"],
 ["Full song on YouTube", "在 YouTube 听全曲", "YouTube에서 전체 곡"],

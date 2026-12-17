@@ -37,16 +37,10 @@ body { padding-bottom: var(--player-height, 0px); }
 #player-title { font: 600 1.125rem/1.3 var(--display); margin-bottom: 2px; }
 .player-links {
  grid-area: links;
- container: player-links / inline-size;
  display: flex;
  flex-wrap: wrap;
  gap: 0 16px;
  align-items: center;
-}
-.store-short { display: none; }
-@container player-links (max-width: 13.75rem) {
- .store-long { display: none; }
- .store-short { display: inline; }
 }
 .player-links a {
  display: inline-flex;
