@@ -1,5 +1,5 @@
 import {listeningNotesCopy} from './listening-notes.js?v=neon';
-import {messageRows,descriptionTranslations} from './translations.js?v=long-previews';
+import {messageRows,descriptionTranslations} from './translations.js?v=spotify-links';
 import {songs} from './data.js?v=neon';
 import {SHAPE_PRESETS} from './engine.js?v=remaining-22';
 

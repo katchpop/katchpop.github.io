@@ -193,6 +193,7 @@ export const messageRows = [
 ["Volume", "音量", "음량"],
 ["Full song on YouTube", "在 YouTube 听全曲", "YouTube에서 전체 곡"],
 ["Watch on YouTube", "在 YouTube 观看", "YouTube에서 보기"],
+["Open on Spotify", "在 Spotify 打开", "Spotify에서 열기"],
 ["Find full song on YouTube", "在 YouTube 找全曲", "YouTube에서 전체 곡 찾기"],
 ["Previews provided courtesy of iTunes.", "试听片段由 iTunes 提供。", "미리 듣기는 iTunes에서 제공합니다."],
 ["Get it on iTunes", "前往 iTunes", "iTunes에서 만나 보세요"],
