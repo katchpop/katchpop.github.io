@@ -8,7 +8,7 @@ export const SHAPE_PRESETS={
  circle:{name:'Circle',label:'Soft around the edges.',tags:['dreamy','comforting'],energy:32,energyRange:[0,54],neighbors:['late-night','nostalgic','bittersweet']},
  star:{name:'Star',label:'A little louder. A little bolder.',tags:['defiant','dancefloor'],energy:92,energyRange:[75,100],neighbors:['dramatic']},
  heart:{name:'Heart',label:'Butterflies, in stereo.',tags:['crush','playful'],energy:66,energyRange:[35,88],neighbors:['dreamy','sunshine','bittersweet']},
- wave:{name:'Wave',label:'For the long way home.',tags:['late-night','bittersweet'],energy:40,energyRange:[20,64],neighbors:['dreamy','heartbreak','nostalgic']},
+ wave:{name:'Wave',closed:false,label:'For the long way home.',tags:['late-night','bittersweet'],energy:40,energyRange:[20,64],neighbors:['dreamy','heartbreak','nostalgic']},
  triangle:{name:'Triangle',label:'Sharp, driving dance-pop',tags:['defiant','dancefloor'],energy:86,energyRange:[72,100],neighbors:['dramatic']},
  square:{name:'Square',label:'Steady beats, catchy loops',tags:['dancefloor','crush'],energy:72,energyRange:[55,88],neighbors:['playful','sunshine']},
  pentagon:{name:'Pentagon',label:'Full melodies, big choruses',tags:['dramatic','sunshine'],energy:80,energyRange:[65,95],neighbors:['dancefloor','playful']},
@@ -42,6 +42,13 @@ export function makePresetPoints(name){
  if(name==='square')return polygon([{x:100,y:65},{x:400,y:65},{x:400,y:365},{x:100,y:365}]);
  if(name==='lshape')return polygon([{x:105,y:65},{x:250,y:65},{x:250,y:195},{x:395,y:195},{x:395,y:365},{x:105,y:365}]);
  if(name==='mountain')return polygon([{x:65,y:345},{x:215,y:70},{x:295,y:225},{x:355,y:145},{x:435,y:345}]);
+ if(name==='wave'){
+  // One continuous stroke. Widen the bends so the six nested strokes turn smoothly.
+  return Array.from({length:97},(_,i)=>{
+   const u=i/96,t=u*2*Math.PI;
+   return {x:90+320*u-10*Math.sin(2*t),y:215-92*Math.sin(t)};
+  });
+ }
  if(name==='capsule'){
   const arc=(cx,start)=>Array.from({length:33},(_,i)=>{const a=start+i*Math.PI/32;return {x:cx+100*Math.cos(a),y:215+100*Math.sin(a)};});
   return polygon([...arc(330,-Math.PI/2),...arc(170,Math.PI/2)]);
@@ -50,8 +57,8 @@ export function makePresetPoints(name){
  return Array.from({length:144},(_,i)=>{
   const t=i/144*Math.PI*2;
   if(name==='heart')return {x:250+160*Math.sin(t)**3,y:215-10*(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))};
-  const r=name==='flower'?140+27*Math.cos(t*5):name==='wave'?112+18*Math.cos(t*3):155;
-  return {x:250+Math.cos(t)*r*(name==='wave'?1.5:1),y:210+Math.sin(t)*r*(name==='wave'?.68:1)};
+  const r=name==='flower'?140+27*Math.cos(t*5):155;
+  return {x:250+Math.cos(t)*r,y:210+Math.sin(t)*r};
  });
 }
 const words = {sunshine:['sun','sunlight','sunny','sunshine','summer','beach','bright','sunset','warm','happy'],crush:['crush','flirt','butterflies','falling in love','romantic','romance'],dreamy:['dream','dreamy','float','floating','cloud','gentle','soft'],dancefloor:['dance','dancing','party','club','workout','running','energetic'],heartbreak:['sad','cry','crying','breakup','heartbreak','broken heart','lonely','miss you'],defiant:['quit','resign','angry','rage','confident','confidence','bold','rebellious','main character'],nostalgic:['nostalgia','nostalgic','school','old days','childhood','throwback','memories'], 'late-night':['night','midnight','night drive','dark'],comforting:['comfort','hug','tired','rest','healing','calm','quiet','safe'],dramatic:['dramatic','drama','cinematic','epic','anthem','powerful'],playful:['cute','fun','playful','bubblegum','sweet','sugar'],bittersweet:['bittersweet','goodbye','moving on','last time','grow up','growing up']};
