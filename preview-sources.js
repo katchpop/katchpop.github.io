@@ -1,6 +1,6 @@
 // Keep the exact URL used for the listening profiles on song.preview.
 // Only the playback path needs to know about another clip of the same recording.
-import {previewPairs} from './preview-pairs.js';
+import {previewPairs} from './preview-pairs.js?v=picks-extended';
 
 export function trackId(store){
  if(!store)return null;

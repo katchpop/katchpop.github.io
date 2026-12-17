@@ -1,4 +1,4 @@
-import {createPreviewVolume} from './player.js?v=long-previews';
+import {createPreviewVolume} from './player.js?v=picks-extended';
 
 export function setupPlayerControls(bar,audio,{uiIcon,toast}){
  const find=selector=>bar.querySelector(selector);
