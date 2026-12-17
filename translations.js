@@ -1,6 +1,6 @@
 import {latestPicksCopy} from './latest-picks.js';
 import {secondgenCopy} from './secondgen.js';
-import {creatorNoteCopy} from './creator-notes.js?v=inline-credit';
+import {creatorNoteCopy} from './creator-notes.js?v=long-previews';
 import {girlgroupCopy} from './girlgroup-picks.js';
 import {fiveGroupCopy} from './five-groups.js';
 import {firstGenerationCopy} from './first-generation.js';

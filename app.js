@@ -1,13 +1,13 @@
 import {renderListeningNote,hasListeningNote} from './listening-notes.js?v=neon';
 import {recommendationReason} from './recommendation-reason.js?v=remaining-22';
-import {creatorNotesHTML} from './creator-notes.js?v=inline-credit';
+import {creatorNotesHTML} from './creator-notes.js?v=long-previews';
 import {songs,unfinished} from './data.js?v=neon';
 import {MOODS,songArtists,filterCatalog,browseCatalog,interpretFeeling,analyzeShape,groupMemories,prepareDrawing,smoothPath,SHAPE_PRESETS,makePresetPoints} from './engine.js?v=remaining-22';
 import {createDiscoverySession,createPaletteCycle} from './discovery.js?v=remaining-22';
 import {createShapeMotion} from './motion.js?v=latest-picks';
-import {createPreviewPlayer} from './player.js?v=compact-player';
-import {setupPlayerControls} from './player-controls.js';
-import {setupLanguage} from './i18n.js?v=language-switch';
+import {createPreviewPlayer} from './player.js?v=long-previews';
+import {setupPlayerControls} from './player-controls.js?v=long-previews';
+import {setupLanguage} from './i18n.js?v=long-previews';
 import {setupScrollHeader} from './header.js';
 import {mergeCollectionBackup} from './collection-backup.js';
 import {migratedURL} from './site-config.js';
@@ -145,7 +145,7 @@ function stepTrack(direction){const list=(playbackQueue.length?playbackQueue:mat
 function timeLabel(seconds){return `${Math.floor(seconds/60)}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;}
 function updateProgress(){
  const d=Number.isFinite(audio.duration)?audio.duration:0,t=audio.currentTime||0;
- $('#elapsed').textContent=timeLabel(t);$('#duration').textContent=timeLabel(d);
+ $('#elapsed').textContent=timeLabel(t);$('#duration').textContent=timeLabel(Math.round(d));
  const seek=$('#seek');
  seek.value=d?t/d*100:0;seek.disabled=!d;
  seek.style.setProperty('--played',seek.value+'%');

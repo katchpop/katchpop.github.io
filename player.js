@@ -1,3 +1,5 @@
+import {previewSources} from './preview-sources.js';
+
 // Some mobile browsers ignore writes to media.volume. Only route their audio
 // through Web Audio once the listener actually moves the volume slider.
 export function createPreviewVolume(audio,Context=globalThis.AudioContext||globalThis.webkitAudioContext){
@@ -27,6 +29,7 @@ export function createPreviewVolume(audio,Context=globalThis.AudioContext||globa
 // queue; pause/resume keeps it, and stale play promises cannot reclaim control.
 export function createPreviewPlayer(audio,onChange=()=>{},{canAdvance=()=>true}={}) {
  let song=null,status='idle',request=0,wantsPlayback=false,continuation=null;
+ let spare=null;
  const snapshot=()=>({song,status});
  const emit=()=>onChange(snapshot());
  const set=value=>{status=value;emit();};
@@ -46,6 +49,12 @@ export function createPreviewPlayer(audio,onChange=()=>{},{canAdvance=()=>true}=
   if(run===continuation&&own===request)start(next,true);
  }
  function fail(){
+  // A broken or region-unavailable extended clip gets one same-song retry,
+  // even when autoplay-next is off. Never advance or restart a paused track.
+  if(spare){
+   const url=spare;spare=null;
+   return loadClip(url,wantsPlayback);
+  }
   const own=request;continuation?.failed.add(song?.id);set('error');
   if(own===request&&wantsPlayback)advance(false);
  }
@@ -59,15 +68,20 @@ export function createPreviewPlayer(audio,onChange=()=>{},{canAdvance=()=>true}=
    if(own!==request)return;
    if(error.name==='NotAllowedError'||error.name==='AbortError'){
     wantsPlayback=false;set(error.name==='NotAllowedError'?'blocked':'paused');
-   }else fail();
+   }else return fail();
   }
  }
  function pause(){wantsPlayback=false;++request;audio.pause();if(song?.preview)set('paused');}
- function start(next,shouldPlay){
+ function loadClip(url,shouldPlay,next=song){
   wantsPlayback=false;++request;audio.pause();song=next;audio.currentTime=0;
-  if(song?.preview)audio.src=song.preview;else audio.removeAttribute?.('src');
-  audio.load();set(song?.preview?'ready':'unavailable');
+  if(url)audio.src=url;else audio.removeAttribute?.('src');
+  audio.load();set(url?'ready':'unavailable');
   if(shouldPlay)return play();
+ }
+ function start(next,shouldPlay){
+  const [first,backup]=previewSources(next);
+  spare=backup;
+  return loadClip(first,shouldPlay,next);
  }
  function select(next,{play:shouldPlay=false,queue=null,nextBatch=null,onAdvance=null}={}){
   continuation=queue?{songs:playable(queue),nextBatch,onAdvance,failed:new Set()}:null;
